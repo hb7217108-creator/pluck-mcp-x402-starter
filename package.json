@@ -1,0 +1,9 @@
+{
+  "name": "pluck-mcp-x402-starter",
+  "version": "1.0.0",
+  "description": "Open-source starter repo: Pluck MCP server + x402 pay-per-call ecommerce/TikTok Shop agent template",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": { "demo": "node examples/demo.mjs" }
+}
