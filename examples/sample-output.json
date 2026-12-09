@@ -1,0 +1,31 @@
+{
+  "capturedAt": "2026-12-09",
+  "command": "node examples/demo.mjs",
+  "mcpInitialize": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "protocolVersion": "2025-03-26",
+      "capabilities": { "tools": { "listChanged": false } },
+      "serverInfo": { "name": "pluck-mcp", "version": "1.2.0" }
+    }
+  },
+  "mcpToolsCount": 16,
+  "mcpToolsFirst8": [
+    "extract_url_markdown",
+    "detect_store_tech_stack",
+    "classify_buyer_intent",
+    "audit_seo_geo_meta",
+    "verify_email",
+    "inspect_domain_intel",
+    "inspect_github_repo",
+    "extract_reddit_thread"
+  ],
+  "x402Discovery": { "provider": "Pluck", "network": "eip155:8453", "endpoints": 16 },
+  "x402Challenge": {
+    "status": 402,
+    "amount": "2000",
+    "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "payTo": "0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228"
+  }
+}
